@@ -104,6 +104,7 @@ default.metallib
 # IDE files
 .vscode/
 .idea/
+.git/
 
 # Distribution
 *.zip
