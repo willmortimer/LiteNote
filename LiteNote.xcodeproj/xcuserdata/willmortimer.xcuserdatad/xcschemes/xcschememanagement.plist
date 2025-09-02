@@ -4,10 +4,33 @@
 <dict>
 	<key>SchemeUserState</key>
 	<dict>
-		<key>LiteNote.xcscheme_^#shared#^_</key>
+		<key>LiteNote-Debug.xcscheme_^#shared#^_</key>
 		<dict>
 			<key>orderHint</key>
 			<integer>0</integer>
+		</dict>
+		<key>LiteNote.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>1</integer>
+		</dict>
+	</dict>
+	<key>SuppressBuildableAutocreation</key>
+	<dict>
+		<key>AFA3BA622E638A3000040090</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>AFA3BA752E638A3200040090</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>AFA3BA7F2E638A3200040090</key>
+		<dict>
+			<key>primary</key>
+			<true/>
 		</dict>
 	</dict>
 </dict>

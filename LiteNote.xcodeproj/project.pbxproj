@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		AFA3BA9F2E63ACCD00040090 /* HotKey in Frameworks */ = {isa = PBXBuildFile; productRef = AFA3BA9E2E63ACCD00040090 /* HotKey */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		AFA3BA772E638A3200040090 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AFA3BA9F2E63ACCD00040090 /* HotKey in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +117,7 @@
 			);
 			name = LiteNote;
 			packageProductDependencies = (
+				AFA3BA9E2E63ACCD00040090 /* HotKey */,
 			);
 			productName = LiteNote;
 			productReference = AFA3BA632E638A3000040090 /* LiteNote.app */;
@@ -195,6 +201,9 @@
 			);
 			mainGroup = AFA3BA5A2E638A3000040090;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AFA3BA9D2E63ACCD00040090 /* XCRemoteSwiftPackageReference "HotKey" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = AFA3BA642E638A3000040090 /* Products */;
 			projectDirPath = "";
@@ -541,6 +550,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AFA3BA9D2E63ACCD00040090 /* XCRemoteSwiftPackageReference "HotKey" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/soffes/HotKey";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AFA3BA9E2E63ACCD00040090 /* HotKey */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AFA3BA9D2E63ACCD00040090 /* XCRemoteSwiftPackageReference "HotKey" */;
+			productName = HotKey;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = AFA3BA5B2E638A3000040090 /* Project object */;
 }
